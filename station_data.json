@@ -10,13 +10,13 @@
     "payment_status": "여민전 결제 가능",
     "source_url": "https://www.sejong.go.kr/prog/yeominStore/life/sub07_05_02/stsList.do",
     "opinet_uni_id": "A0014276",
-    "trade_dt": "20261215",
-    "trade_tm": "175518",
+    "trade_dt": "20261216",
+    "trade_tm": "070712",
     "gasoline_price_today": "1785원/L",
     "match_source": "Opinet API",
     "price_num": 1785,
-    "updated_at_fmt": "26.12.15 17:55",
-    "_updated_at_dt": "2026-12-15T17:55:18",
+    "updated_at_fmt": "26.12.16 07:07",
+    "_updated_at_dt": "2026-12-16T07:07:12",
     "opinet_os_nm": "흥진셀프주유소",
     "opinet_new_adr": "세종시 조치원읍 세종로 2563",
     "latitude": "446190.0",
@@ -28,19 +28,19 @@
         "product_code": "B027",
         "price_text": "1785원/L",
         "price_num": 1785,
-        "trade_dt": "20261215",
-        "trade_tm": "175518",
-        "updated_at_fmt": "26.12.15 17:55",
-        "_updated_at_dt": "2026-12-15T17:55:18"
+        "trade_dt": "20261216",
+        "trade_tm": "070712",
+        "updated_at_fmt": "26.12.16 07:07",
+        "_updated_at_dt": "2026-12-16T07:07:12"
       },
       "경유": {
         "product_code": "D047",
         "price_text": "1785원/L",
         "price_num": 1785,
         "trade_dt": "20261215",
-        "trade_tm": "173343",
-        "updated_at_fmt": "26.12.15 17:33",
-        "_updated_at_dt": "2026-12-15T17:33:43"
+        "trade_tm": "182634",
+        "updated_at_fmt": "26.12.15 18:26",
+        "_updated_at_dt": "2026-12-15T18:26:34"
       }
     },
     "primary_price_today": "1785원/L"
@@ -56,15 +56,15 @@
     "payment_status": "여민전 결제 가능",
     "source_url": "https://www.sejong.go.kr/prog/yeominStore/life/sub07_05_02/stsList.do",
     "opinet_uni_id": "A0014347",
-    "trade_dt": "20261215",
-    "trade_tm": "175754",
+    "trade_dt": "20261216",
+    "trade_tm": "002937",
     "gasoline_price_today": "1867원/L",
     "match_source": "Opinet API",
     "opinet_os_nm": "중앙주유소",
     "opinet_new_adr": "세종 조치원읍 새내로 201",
     "price_num": 1867,
-    "updated_at_fmt": "26.12.15 17:57",
-    "_updated_at_dt": "2026-12-15T17:57:54",
+    "updated_at_fmt": "26.12.16 00:29",
+    "_updated_at_dt": "2026-12-16T00:29:37",
     "latitude": "445648.0",
     "longitude": "337262.0",
     "opinet_product_code": "B027",
@@ -74,19 +74,19 @@
         "product_code": "B027",
         "price_text": "1867원/L",
         "price_num": 1867,
-        "trade_dt": "20261215",
-        "trade_tm": "175754",
-        "updated_at_fmt": "26.12.15 17:57",
-        "_updated_at_dt": "2026-12-15T17:57:54"
+        "trade_dt": "20261216",
+        "trade_tm": "002937",
+        "updated_at_fmt": "26.12.16 00:29",
+        "_updated_at_dt": "2026-12-16T00:29:37"
       },
       "경유": {
         "product_code": "D047",
         "price_text": "1847원/L",
         "price_num": 1847,
         "trade_dt": "20261215",
-        "trade_tm": "142907",
-        "updated_at_fmt": "26.12.15 14:29",
-        "_updated_at_dt": "2026-12-15T14:29:07"
+        "trade_tm": "200908",
+        "updated_at_fmt": "26.12.15 20:09",
+        "_updated_at_dt": "2026-12-15T20:09:08"
       }
     },
     "primary_price_today": "1867원/L"
@@ -103,12 +103,12 @@
     "source_url": "https://www.sejong.go.kr/prog/yeominStore/life/sub07_05_02/stsList.do",
     "opinet_uni_id": "A0014233",
     "trade_dt": "20261215",
-    "trade_tm": "172610",
+    "trade_tm": "202835",
     "gasoline_price_today": "1899원/L",
     "match_source": "Opinet API",
     "price_num": 1899,
-    "updated_at_fmt": "26.12.15 17:26",
-    "_updated_at_dt": "2026-12-15T17:26:10",
+    "updated_at_fmt": "26.12.15 20:28",
+    "_updated_at_dt": "2026-12-15T20:28:35",
     "opinet_os_nm": "동유주유소",
     "opinet_new_adr": "세종시 조치원읍 새내로 142",
     "latitude": "445065.4",
@@ -121,18 +121,18 @@
         "price_text": "1899원/L",
         "price_num": 1899,
         "trade_dt": "20261215",
-        "trade_tm": "172610",
-        "updated_at_fmt": "26.12.15 17:26",
-        "_updated_at_dt": "2026-12-15T17:26:10"
+        "trade_tm": "202835",
+        "updated_at_fmt": "26.12.15 20:28",
+        "_updated_at_dt": "2026-12-15T20:28:35"
       },
       "경유": {
         "product_code": "D047",
-        "price_text": "1899원/L",
-        "price_num": 1899,
-        "trade_dt": "20261215",
-        "trade_tm": "171312",
-        "updated_at_fmt": "26.12.15 17:13",
-        "_updated_at_dt": "2026-12-15T17:13:12"
+        "price_text": "1839원/L",
+        "price_num": 1839,
+        "trade_dt": "20261216",
+        "trade_tm": "075035",
+        "updated_at_fmt": "26.12.16 07:50",
+        "_updated_at_dt": "2026-12-16T07:50:35"
       }
     },
     "primary_price_today": "1899원/L"
@@ -170,13 +170,13 @@
     "payment_status": "여민전 결제 가능",
     "source_url": "https://www.sejong.go.kr/prog/yeominStore/life/sub07_05_02/stsList.do",
     "opinet_uni_id": "A0014266",
-    "trade_dt": "20261215",
-    "trade_tm": "171109",
+    "trade_dt": "20261216",
+    "trade_tm": "074135",
     "gasoline_price_today": "1848원/L",
     "match_source": "Opinet API",
     "price_num": 1848,
-    "updated_at_fmt": "26.12.15 17:11",
-    "_updated_at_dt": "2026-12-15T17:11:09",
+    "updated_at_fmt": "26.12.16 07:41",
+    "_updated_at_dt": "2026-12-16T07:41:35",
     "opinet_os_nm": "내판주유소",
     "opinet_new_adr": "세종특별자치시 연동면 청연로 639",
     "latitude": "440254.0",
@@ -188,19 +188,19 @@
         "product_code": "B027",
         "price_text": "1848원/L",
         "price_num": 1848,
-        "trade_dt": "20261215",
-        "trade_tm": "171109",
-        "updated_at_fmt": "26.12.15 17:11",
-        "_updated_at_dt": "2026-12-15T17:11:09"
+        "trade_dt": "20261216",
+        "trade_tm": "074135",
+        "updated_at_fmt": "26.12.16 07:41",
+        "_updated_at_dt": "2026-12-16T07:41:35"
       },
       "경유": {
         "product_code": "D047",
         "price_text": "1839원/L",
         "price_num": 1839,
         "trade_dt": "20261215",
-        "trade_tm": "161454",
-        "updated_at_fmt": "26.12.15 16:14",
-        "_updated_at_dt": "2026-12-15T16:14:54"
+        "trade_tm": "194919",
+        "updated_at_fmt": "26.12.15 19:49",
+        "_updated_at_dt": "2026-12-15T19:49:19"
       }
     },
     "primary_price_today": "1848원/L"
@@ -262,13 +262,13 @@
     "payment_status": "여민전 결제 가능",
     "source_url": "https://www.sejong.go.kr/prog/yeominStore/life/sub07_05_02/stsList.do",
     "opinet_uni_id": "A0033459",
-    "trade_dt": "20261215",
-    "trade_tm": "073545",
+    "trade_dt": "20261216",
+    "trade_tm": "075153",
     "gasoline_price_today": "1792원/L",
     "match_source": "Opinet API",
     "price_num": 1792,
-    "updated_at_fmt": "26.12.15 07:35",
-    "_updated_at_dt": "2026-12-15T07:35:45",
+    "updated_at_fmt": "26.12.16 07:51",
+    "_updated_at_dt": "2026-12-16T07:51:53",
     "opinet_os_nm": "㈜진성 가람Self주유소",
     "opinet_new_adr": "세종특별자치시 금송로 589",
     "latitude": "429585.91137",
@@ -280,28 +280,28 @@
         "product_code": "B027",
         "price_text": "1792원/L",
         "price_num": 1792,
-        "trade_dt": "20261215",
-        "trade_tm": "073545",
-        "updated_at_fmt": "26.12.15 07:35",
-        "_updated_at_dt": "2026-12-15T07:35:45"
+        "trade_dt": "20261216",
+        "trade_tm": "075153",
+        "updated_at_fmt": "26.12.16 07:51",
+        "_updated_at_dt": "2026-12-16T07:51:53"
       },
       "경유": {
         "product_code": "D047",
         "price_text": "1772원/L",
         "price_num": 1772,
-        "trade_dt": "20261215",
-        "trade_tm": "073545",
-        "updated_at_fmt": "26.12.15 07:35",
-        "_updated_at_dt": "2026-12-15T07:35:45"
+        "trade_dt": "20261216",
+        "trade_tm": "075725",
+        "updated_at_fmt": "26.12.16 07:57",
+        "_updated_at_dt": "2026-12-16T07:57:25"
       },
       "고급휘발유": {
         "product_code": "B034",
         "price_text": "2250원/L",
         "price_num": 2250,
-        "trade_dt": "20261215",
-        "trade_tm": "172035",
-        "updated_at_fmt": "26.12.15 17:20",
-        "_updated_at_dt": "2026-12-15T17:20:35"
+        "trade_dt": "20261216",
+        "trade_tm": "073559",
+        "updated_at_fmt": "26.12.16 07:35",
+        "_updated_at_dt": "2026-12-16T07:35:59"
       }
     },
     "primary_price_today": "1792원/L"
@@ -317,13 +317,13 @@
     "payment_status": "여민전 결제 가능",
     "source_url": "https://www.sejong.go.kr/prog/yeominStore/life/sub07_05_02/stsList.do",
     "opinet_uni_id": "A0020807",
-    "trade_dt": "20261215",
-    "trade_tm": "151418",
+    "trade_dt": "20261216",
+    "trade_tm": "065938",
     "gasoline_price_today": "1824원/L",
     "match_source": "Opinet API",
     "price_num": 1824,
-    "updated_at_fmt": "26.12.15 15:14",
-    "_updated_at_dt": "2026-12-15T15:14:18",
+    "updated_at_fmt": "26.12.16 06:59",
+    "_updated_at_dt": "2026-12-16T06:59:38",
     "opinet_os_nm": "장기주유소",
     "opinet_new_adr": "세종특별자치시 장군면 장척로 408-7",
     "latitude": "433229.8213",
@@ -335,19 +335,19 @@
         "product_code": "B027",
         "price_text": "1824원/L",
         "price_num": 1824,
-        "trade_dt": "20261215",
-        "trade_tm": "151418",
-        "updated_at_fmt": "26.12.15 15:14",
-        "_updated_at_dt": "2026-12-15T15:14:18"
+        "trade_dt": "20261216",
+        "trade_tm": "065938",
+        "updated_at_fmt": "26.12.16 06:59",
+        "_updated_at_dt": "2026-12-16T06:59:38"
       },
       "경유": {
         "product_code": "D047",
         "price_text": "1813원/L",
         "price_num": 1813,
         "trade_dt": "20261215",
-        "trade_tm": "152445",
-        "updated_at_fmt": "26.12.15 15:24",
-        "_updated_at_dt": "2026-12-15T15:24:45"
+        "trade_tm": "183429",
+        "updated_at_fmt": "26.12.15 18:34",
+        "_updated_at_dt": "2026-12-15T18:34:29"
       }
     },
     "primary_price_today": "1824원/L"
@@ -364,12 +364,12 @@
     "source_url": "https://www.sejong.go.kr/prog/yeominStore/life/sub07_05_02/stsList.do",
     "opinet_uni_id": "A0015603",
     "trade_dt": "20261215",
-    "trade_tm": "160142",
+    "trade_tm": "182525",
     "gasoline_price_today": "1895원/L",
     "match_source": "Opinet API",
     "price_num": 1895,
-    "updated_at_fmt": "26.12.15 16:01",
-    "_updated_at_dt": "2026-12-15T16:01:42",
+    "updated_at_fmt": "26.12.15 18:25",
+    "_updated_at_dt": "2026-12-15T18:25:25",
     "opinet_os_nm": "승덕주유소",
     "opinet_new_adr": "세종특별자치시 소정면 세종로 4317",
     "latitude": "455831.90926",
@@ -391,9 +391,9 @@
         "price_text": "1895원/L",
         "price_num": 1895,
         "trade_dt": "20261215",
-        "trade_tm": "160142",
-        "updated_at_fmt": "26.12.15 16:01",
-        "_updated_at_dt": "2026-12-15T16:01:42"
+        "trade_tm": "182525",
+        "updated_at_fmt": "26.12.15 18:25",
+        "_updated_at_dt": "2026-12-15T18:25:25"
       },
       "고급휘발유": {
         "product_code": "B034",
@@ -465,14 +465,14 @@
     "source_url": "https://www.sejong.go.kr/prog/yeominStore/life/sub07_05_02/stsList.do",
     "opinet_uni_id": "A0014428",
     "trade_dt": "20261215",
-    "trade_tm": "153053",
+    "trade_tm": "183533",
     "gasoline_price_today": "1879원/L",
     "match_source": "Opinet API",
     "latitude": "443903.7085",
     "longitude": "337353.2435",
     "price_num": 1879,
-    "updated_at_fmt": "26.12.15 15:30",
-    "_updated_at_dt": "2026-12-15T15:30:53",
+    "updated_at_fmt": "26.12.15 18:35",
+    "_updated_at_dt": "2026-12-15T18:35:33",
     "opinet_os_nm": "삼정주유소",
     "opinet_new_adr": "세종 조치원읍 충현로 53",
     "opinet_product_code": "B027",
@@ -483,18 +483,18 @@
         "price_text": "1879원/L",
         "price_num": 1879,
         "trade_dt": "20261215",
-        "trade_tm": "153053",
-        "updated_at_fmt": "26.12.15 15:30",
-        "_updated_at_dt": "2026-12-15T15:30:53"
+        "trade_tm": "183533",
+        "updated_at_fmt": "26.12.15 18:35",
+        "_updated_at_dt": "2026-12-15T18:35:33"
       },
       "경유": {
         "product_code": "D047",
         "price_text": "1869원/L",
         "price_num": 1869,
         "trade_dt": "20261215",
-        "trade_tm": "130511",
-        "updated_at_fmt": "26.12.15 13:05",
-        "_updated_at_dt": "2026-12-15T13:05:11"
+        "trade_tm": "192253",
+        "updated_at_fmt": "26.12.15 19:22",
+        "_updated_at_dt": "2026-12-15T19:22:53"
       }
     },
     "primary_price_today": "1879원/L"
@@ -533,12 +533,12 @@
     "source_url": "https://www.sejong.go.kr/prog/yeominStore/life/sub07_05_02/stsList.do",
     "opinet_uni_id": "A0014413",
     "trade_dt": "20261215",
-    "trade_tm": "151623",
+    "trade_tm": "180302",
     "gasoline_price_today": "1830원/L",
     "match_source": "Opinet API",
     "price_num": 1830,
-    "updated_at_fmt": "26.12.15 15:16",
-    "_updated_at_dt": "2026-12-15T15:16:23",
+    "updated_at_fmt": "26.12.15 18:03",
+    "_updated_at_dt": "2026-12-15T18:03:02",
     "opinet_os_nm": "송학주유소",
     "opinet_new_adr": "세종특별자치시 장군면 의당전의로 677",
     "latitude": "437574.4",
@@ -551,18 +551,18 @@
         "price_text": "1830원/L",
         "price_num": 1830,
         "trade_dt": "20261215",
-        "trade_tm": "151623",
-        "updated_at_fmt": "26.12.15 15:16",
-        "_updated_at_dt": "2026-12-15T15:16:23"
+        "trade_tm": "180302",
+        "updated_at_fmt": "26.12.15 18:03",
+        "_updated_at_dt": "2026-12-15T18:03:02"
       },
       "경유": {
         "product_code": "D047",
         "price_text": "1790원/L",
         "price_num": 1790,
-        "trade_dt": "20261215",
-        "trade_tm": "161037",
-        "updated_at_fmt": "26.12.15 16:10",
-        "_updated_at_dt": "2026-12-15T16:10:37"
+        "trade_dt": "20261216",
+        "trade_tm": "070120",
+        "updated_at_fmt": "26.12.16 07:01",
+        "_updated_at_dt": "2026-12-16T07:01:20"
       }
     },
     "primary_price_today": "1830원/L"
@@ -578,13 +578,13 @@
     "payment_status": "여민전 결제 가능",
     "source_url": "https://www.sejong.go.kr/prog/yeominStore/life/sub07_05_02/stsList.do",
     "opinet_uni_id": "A0014403",
-    "trade_dt": "20261215",
-    "trade_tm": "152133",
+    "trade_dt": "20261216",
+    "trade_tm": "073403",
     "gasoline_price_today": "1835원/L",
     "match_source": "Opinet API",
     "price_num": 1835,
-    "updated_at_fmt": "26.12.15 15:21",
-    "_updated_at_dt": "2026-12-15T15:21:33",
+    "updated_at_fmt": "26.12.16 07:34",
+    "_updated_at_dt": "2026-12-16T07:34:03",
     "opinet_os_nm": "황용주유소",
     "opinet_new_adr": "세종 금남면 황용1길 40",
     "latitude": "431335.6466",
@@ -596,19 +596,19 @@
         "product_code": "B027",
         "price_text": "1835원/L",
         "price_num": 1835,
-        "trade_dt": "20261215",
-        "trade_tm": "152133",
-        "updated_at_fmt": "26.12.15 15:21",
-        "_updated_at_dt": "2026-12-15T15:21:33"
+        "trade_dt": "20261216",
+        "trade_tm": "073403",
+        "updated_at_fmt": "26.12.16 07:34",
+        "_updated_at_dt": "2026-12-16T07:34:03"
       },
       "경유": {
         "product_code": "D047",
         "price_text": "1825원/L",
         "price_num": 1825,
-        "trade_dt": "20261215",
-        "trade_tm": "153356",
-        "updated_at_fmt": "26.12.15 15:33",
-        "_updated_at_dt": "2026-12-15T15:33:56"
+        "trade_dt": "20261216",
+        "trade_tm": "075901",
+        "updated_at_fmt": "26.12.16 07:59",
+        "_updated_at_dt": "2026-12-16T07:59:01"
       }
     },
     "primary_price_today": "1835원/L"
@@ -625,14 +625,14 @@
     "source_url": "https://www.sejong.go.kr/prog/yeominStore/life/sub07_05_02/stsList.do",
     "opinet_uni_id": "A0014359",
     "trade_dt": "20261215",
-    "trade_tm": "162040",
+    "trade_tm": "182454",
     "gasoline_price_today": "1835원/L",
     "match_source": "Opinet API",
     "latitude": "436892.4922",
     "longitude": "343523.0945",
     "price_num": 1835,
-    "updated_at_fmt": "26.12.15 16:20",
-    "_updated_at_dt": "2026-12-15T16:20:40",
+    "updated_at_fmt": "26.12.15 18:24",
+    "_updated_at_dt": "2026-12-15T18:24:54",
     "opinet_os_nm": "신사주유소",
     "opinet_new_adr": "세종 부강면 청연로 71",
     "opinet_product_code": "B027",
@@ -643,18 +643,18 @@
         "price_text": "1835원/L",
         "price_num": 1835,
         "trade_dt": "20261215",
-        "trade_tm": "162040",
-        "updated_at_fmt": "26.12.15 16:20",
-        "_updated_at_dt": "2026-12-15T16:20:40"
+        "trade_tm": "182454",
+        "updated_at_fmt": "26.12.15 18:24",
+        "_updated_at_dt": "2026-12-15T18:24:54"
       },
       "경유": {
         "product_code": "D047",
         "price_text": "1825원/L",
         "price_num": 1825,
-        "trade_dt": "20261215",
-        "trade_tm": "163128",
-        "updated_at_fmt": "26.12.15 16:31",
-        "_updated_at_dt": "2026-12-15T16:31:28"
+        "trade_dt": "20261216",
+        "trade_tm": "072650",
+        "updated_at_fmt": "26.12.16 07:26",
+        "_updated_at_dt": "2026-12-16T07:26:50"
       }
     },
     "primary_price_today": "1835원/L"
@@ -670,13 +670,13 @@
     "payment_status": "여민전 결제 가능",
     "source_url": "https://www.sejong.go.kr/prog/yeominStore/life/sub07_05_02/stsList.do",
     "opinet_uni_id": "A0014269",
-    "trade_dt": "20261215",
-    "trade_tm": "154752",
+    "trade_dt": "20261216",
+    "trade_tm": "073926",
     "gasoline_price_today": "1849원/L",
     "match_source": "Opinet API",
     "price_num": 1849,
-    "updated_at_fmt": "26.12.15 15:47",
-    "_updated_at_dt": "2026-12-15T15:47:52",
+    "updated_at_fmt": "26.12.16 07:39",
+    "_updated_at_dt": "2026-12-16T07:39:26",
     "opinet_os_nm": "명화제일주유소",
     "opinet_new_adr": "세종특별자치시 전동면 운주산로 224",
     "latitude": "449540.0",
@@ -688,19 +688,19 @@
         "product_code": "B027",
         "price_text": "1849원/L",
         "price_num": 1849,
-        "trade_dt": "20261215",
-        "trade_tm": "154752",
-        "updated_at_fmt": "26.12.15 15:47",
-        "_updated_at_dt": "2026-12-15T15:47:52"
+        "trade_dt": "20261216",
+        "trade_tm": "073926",
+        "updated_at_fmt": "26.12.16 07:39",
+        "_updated_at_dt": "2026-12-16T07:39:26"
       },
       "경유": {
         "product_code": "D047",
         "price_text": "1829원/L",
         "price_num": 1829,
         "trade_dt": "20261215",
-        "trade_tm": "150918",
-        "updated_at_fmt": "26.12.15 15:09",
-        "_updated_at_dt": "2026-12-15T15:09:18"
+        "trade_tm": "182316",
+        "updated_at_fmt": "26.12.15 18:23",
+        "_updated_at_dt": "2026-12-15T18:23:16"
       }
     },
     "primary_price_today": "1849원/L"
@@ -716,8 +716,8 @@
     "payment_status": "여민전 결제 가능",
     "source_url": "https://www.sejong.go.kr/prog/yeominStore/life/sub07_05_02/stsList.do",
     "opinet_uni_id": "A0014227",
-    "trade_dt": "20261215",
-    "trade_tm": "164005",
+    "trade_dt": "20261216",
+    "trade_tm": "070046",
     "gasoline_price_today": "1869원/L",
     "match_source": "Opinet API",
     "opinet_os_nm": "평산주유소",
@@ -725,8 +725,8 @@
     "latitude": "443286.3641",
     "longitude": "337480.4798",
     "price_num": 1869,
-    "updated_at_fmt": "26.12.15 16:40",
-    "_updated_at_dt": "2026-12-15T16:40:05",
+    "updated_at_fmt": "26.12.16 07:00",
+    "_updated_at_dt": "2026-12-16T07:00:46",
     "opinet_product_code": "B027",
     "fuel_type": "휘발유",
     "fuel_prices": {
@@ -734,19 +734,19 @@
         "product_code": "B027",
         "price_text": "1869원/L",
         "price_num": 1869,
-        "trade_dt": "20261215",
-        "trade_tm": "164005",
-        "updated_at_fmt": "26.12.15 16:40",
-        "_updated_at_dt": "2026-12-15T16:40:05"
+        "trade_dt": "20261216",
+        "trade_tm": "070046",
+        "updated_at_fmt": "26.12.16 07:00",
+        "_updated_at_dt": "2026-12-16T07:00:46"
       },
       "경유": {
         "product_code": "D047",
         "price_text": "1839원/L",
         "price_num": 1839,
-        "trade_dt": "20261215",
-        "trade_tm": "172025",
-        "updated_at_fmt": "26.12.15 17:20",
-        "_updated_at_dt": "2026-12-15T17:20:25"
+        "trade_dt": "20261216",
+        "trade_tm": "074146",
+        "updated_at_fmt": "26.12.16 07:41",
+        "_updated_at_dt": "2026-12-16T07:41:46"
       }
     },
     "primary_price_today": "1869원/L"
@@ -762,15 +762,15 @@
     "payment_status": "여민전 결제 가능",
     "source_url": "https://www.sejong.go.kr/prog/yeominStore/life/sub07_05_02/stsList.do",
     "opinet_uni_id": "A0014202",
-    "trade_dt": "20261215",
-    "trade_tm": "152557",
+    "trade_dt": "20261216",
+    "trade_tm": "000315",
     "gasoline_price_today": "1890원/L",
     "match_source": "Opinet API",
     "opinet_os_nm": "태산주유소",
     "opinet_new_adr": "세종특별자치시 소정면 세종로 4274",
     "price_num": 1890,
-    "updated_at_fmt": "26.12.15 15:25",
-    "_updated_at_dt": "2026-12-15T15:25:57",
+    "updated_at_fmt": "26.12.16 00:03",
+    "_updated_at_dt": "2026-12-16T00:03:15",
     "latitude": "455490.0",
     "longitude": "324571.0",
     "opinet_product_code": "B027",
@@ -780,19 +780,19 @@
         "product_code": "B027",
         "price_text": "1890원/L",
         "price_num": 1890,
-        "trade_dt": "20261215",
-        "trade_tm": "152557",
-        "updated_at_fmt": "26.12.15 15:25",
-        "_updated_at_dt": "2026-12-15T15:25:57"
+        "trade_dt": "20261216",
+        "trade_tm": "000315",
+        "updated_at_fmt": "26.12.16 00:03",
+        "_updated_at_dt": "2026-12-16T00:03:15"
       },
       "경유": {
         "product_code": "D047",
         "price_text": "1890원/L",
         "price_num": 1890,
         "trade_dt": "20261215",
-        "trade_tm": "165324",
-        "updated_at_fmt": "26.12.15 16:53",
-        "_updated_at_dt": "2026-12-15T16:53:24"
+        "trade_tm": "223940",
+        "updated_at_fmt": "26.12.15 22:39",
+        "_updated_at_dt": "2026-12-15T22:39:40"
       }
     },
     "primary_price_today": "1890원/L"
@@ -808,8 +808,8 @@
     "payment_status": "여민전 결제 가능",
     "source_url": "https://www.sejong.go.kr/prog/yeominStore/life/sub07_05_02/stsList.do",
     "opinet_uni_id": "A0014198",
-    "trade_dt": "20261215",
-    "trade_tm": "174220",
+    "trade_dt": "20261216",
+    "trade_tm": "074840",
     "gasoline_price_today": "1783원/L",
     "match_source": "Opinet API",
     "opinet_os_nm": "그린주유소",
@@ -817,8 +817,8 @@
     "latitude": "447622.5812",
     "longitude": "336679.7783",
     "price_num": 1783,
-    "updated_at_fmt": "26.12.15 17:42",
-    "_updated_at_dt": "2026-12-15T17:42:20",
+    "updated_at_fmt": "26.12.16 07:48",
+    "_updated_at_dt": "2026-12-16T07:48:40",
     "opinet_product_code": "B027",
     "fuel_type": "휘발유",
     "fuel_prices": {
@@ -826,28 +826,28 @@
         "product_code": "B027",
         "price_text": "1783원/L",
         "price_num": 1783,
-        "trade_dt": "20261215",
-        "trade_tm": "174220",
-        "updated_at_fmt": "26.12.15 17:42",
-        "_updated_at_dt": "2026-12-15T17:42:20"
+        "trade_dt": "20261216",
+        "trade_tm": "074840",
+        "updated_at_fmt": "26.12.16 07:48",
+        "_updated_at_dt": "2026-12-16T07:48:40"
       },
       "경유": {
         "product_code": "D047",
         "price_text": "1783원/L",
         "price_num": 1783,
-        "trade_dt": "20261215",
-        "trade_tm": "175030",
-        "updated_at_fmt": "26.12.15 17:50",
-        "_updated_at_dt": "2026-12-15T17:50:30"
+        "trade_dt": "20261216",
+        "trade_tm": "075354",
+        "updated_at_fmt": "26.12.16 07:53",
+        "_updated_at_dt": "2026-12-16T07:53:54"
       },
       "고급휘발유": {
         "product_code": "B034",
         "price_text": "2295원/L",
         "price_num": 2295,
         "trade_dt": "20261215",
-        "trade_tm": "164332",
-        "updated_at_fmt": "26.12.15 16:43",
-        "_updated_at_dt": "2026-12-15T16:43:32"
+        "trade_tm": "203835",
+        "updated_at_fmt": "26.12.15 20:38",
+        "_updated_at_dt": "2026-12-15T20:38:35"
       }
     },
     "primary_price_today": "1783원/L"
@@ -863,15 +863,15 @@
     "payment_status": "여민전 결제 가능",
     "source_url": "https://www.sejong.go.kr/prog/yeominStore/life/sub07_05_02/stsList.do",
     "opinet_uni_id": "A0014153",
-    "trade_dt": "20261215",
-    "trade_tm": "174618",
+    "trade_dt": "20261216",
+    "trade_tm": "072246",
     "gasoline_price_today": "1790원/L",
     "match_source": "Opinet API",
     "latitude": "445506.6584",
     "longitude": "337317.7106",
     "price_num": 1790,
-    "updated_at_fmt": "26.12.15 17:46",
-    "_updated_at_dt": "2026-12-15T17:46:18",
+    "updated_at_fmt": "26.12.16 07:22",
+    "_updated_at_dt": "2026-12-16T07:22:46",
     "opinet_os_nm": "금빛주유소",
     "opinet_new_adr": "세종특별자치시 조치원읍 새내로 182",
     "opinet_product_code": "B027",
@@ -881,19 +881,19 @@
         "product_code": "B027",
         "price_text": "1790원/L",
         "price_num": 1790,
-        "trade_dt": "20261215",
-        "trade_tm": "174618",
-        "updated_at_fmt": "26.12.15 17:46",
-        "_updated_at_dt": "2026-12-15T17:46:18"
+        "trade_dt": "20261216",
+        "trade_tm": "072246",
+        "updated_at_fmt": "26.12.16 07:22",
+        "_updated_at_dt": "2026-12-16T07:22:46"
       },
       "경유": {
         "product_code": "D047",
         "price_text": "1770원/L",
         "price_num": 1770,
-        "trade_dt": "20261215",
-        "trade_tm": "165657",
-        "updated_at_fmt": "26.12.15 16:56",
-        "_updated_at_dt": "2026-12-15T16:56:57"
+        "trade_dt": "20261216",
+        "trade_tm": "063058",
+        "updated_at_fmt": "26.12.16 06:30",
+        "_updated_at_dt": "2026-12-16T06:30:58"
       },
       "고급휘발유": {
         "product_code": "B034",
@@ -940,13 +940,13 @@
     "payment_status": "여민전 결제 가능",
     "source_url": "https://www.sejong.go.kr/prog/yeominStore/life/sub07_05_02/stsList.do",
     "opinet_uni_id": "A0014374",
-    "trade_dt": "20261215",
-    "trade_tm": "150128",
+    "trade_dt": "20261216",
+    "trade_tm": "064302",
     "gasoline_price_today": "1829원/L",
     "match_source": "Opinet API",
     "price_num": 1829,
-    "updated_at_fmt": "26.12.15 15:01",
-    "_updated_at_dt": "2026-12-15T15:01:28",
+    "updated_at_fmt": "26.12.16 06:43",
+    "_updated_at_dt": "2026-12-16T06:43:02",
     "opinet_os_nm": "세종주유소",
     "opinet_new_adr": "세종 소정면 세종로 4313",
     "latitude": "455782.45684",
@@ -958,19 +958,19 @@
         "product_code": "B027",
         "price_text": "1829원/L",
         "price_num": 1829,
-        "trade_dt": "20261215",
-        "trade_tm": "150128",
-        "updated_at_fmt": "26.12.15 15:01",
-        "_updated_at_dt": "2026-12-15T15:01:28"
+        "trade_dt": "20261216",
+        "trade_tm": "064302",
+        "updated_at_fmt": "26.12.16 06:43",
+        "_updated_at_dt": "2026-12-16T06:43:02"
       },
       "경유": {
         "product_code": "D047",
         "price_text": "1819원/L",
         "price_num": 1819,
-        "trade_dt": "20261215",
-        "trade_tm": "160305",
-        "updated_at_fmt": "26.12.15 16:03",
-        "_updated_at_dt": "2026-12-15T16:03:05"
+        "trade_dt": "20261216",
+        "trade_tm": "064514",
+        "updated_at_fmt": "26.12.16 06:45",
+        "_updated_at_dt": "2026-12-16T06:45:14"
       }
     },
     "primary_price_today": "1829원/L"
@@ -986,13 +986,13 @@
     "payment_status": "여민전 결제 가능",
     "source_url": "https://www.sejong.go.kr/prog/yeominStore/life/sub07_05_02/stsList.do",
     "opinet_uni_id": "A0014351",
-    "trade_dt": "20261215",
-    "trade_tm": "172022",
+    "trade_dt": "20261216",
+    "trade_tm": "061917",
     "gasoline_price_today": "1890원/L",
     "match_source": "Opinet API",
     "price_num": 1890,
-    "updated_at_fmt": "26.12.15 17:20",
-    "_updated_at_dt": "2026-12-15T17:20:22",
+    "updated_at_fmt": "26.12.16 06:19",
+    "_updated_at_dt": "2026-12-16T06:19:17",
     "opinet_os_nm": "백제주유소",
     "opinet_new_adr": "세종 소정면 차령고개로 1087",
     "latitude": "454924.0",
@@ -1004,19 +1004,19 @@
         "product_code": "B027",
         "price_text": "1890원/L",
         "price_num": 1890,
-        "trade_dt": "20261215",
-        "trade_tm": "172022",
-        "updated_at_fmt": "26.12.15 17:20",
-        "_updated_at_dt": "2026-12-15T17:20:22"
+        "trade_dt": "20261216",
+        "trade_tm": "061917",
+        "updated_at_fmt": "26.12.16 06:19",
+        "_updated_at_dt": "2026-12-16T06:19:17"
       },
       "경유": {
         "product_code": "D047",
         "price_text": "1890원/L",
         "price_num": 1890,
         "trade_dt": "20261215",
-        "trade_tm": "155016",
-        "updated_at_fmt": "26.12.15 15:50",
-        "_updated_at_dt": "2026-12-15T15:50:16"
+        "trade_tm": "180604",
+        "updated_at_fmt": "26.12.15 18:06",
+        "_updated_at_dt": "2026-12-15T18:06:04"
       }
     },
     "primary_price_today": "1890원/L"
@@ -1352,10 +1352,10 @@
         "product_code": "D047",
         "price_text": "1769원/L",
         "price_num": 1769,
-        "trade_dt": "20261215",
-        "trade_tm": "150221",
-        "updated_at_fmt": "26.12.15 15:02",
-        "_updated_at_dt": "2026-12-15T15:02:21"
+        "trade_dt": "20261216",
+        "trade_tm": "070045",
+        "updated_at_fmt": "26.12.16 07:00",
+        "_updated_at_dt": "2026-12-16T07:00:45"
       }
     },
     "primary_price_today": "1789원/L"
@@ -1397,10 +1397,10 @@
         "product_code": "D047",
         "price_text": "1769원/L",
         "price_num": 1769,
-        "trade_dt": "20261215",
-        "trade_tm": "150221",
-        "updated_at_fmt": "26.12.15 15:02",
-        "_updated_at_dt": "2026-12-15T15:02:21"
+        "trade_dt": "20261216",
+        "trade_tm": "070045",
+        "updated_at_fmt": "26.12.16 07:00",
+        "_updated_at_dt": "2026-12-16T07:00:45"
       }
     },
     "primary_price_today": "1789원/L"
@@ -1440,14 +1440,14 @@
     "source_url": "https://search.konacard.co.kr/payable-merchants/cheongju",
     "opinet_uni_id": "A0017180",
     "trade_dt": "20261215",
-    "trade_tm": "173259",
+    "trade_tm": "204202",
     "gasoline_price_today": "1895원/L",
     "match_source": "Opinet API",
     "opinet_os_nm": "고향주유소",
     "opinet_new_adr": "충북 청주시 청원구 오창읍 두릉유리로 1129",
     "price_num": 1895,
-    "updated_at_fmt": "26.12.15 17:32",
-    "_updated_at_dt": "2026-12-15T17:32:59",
+    "updated_at_fmt": "26.12.15 20:42",
+    "_updated_at_dt": "2026-12-15T20:42:02",
     "payment_status": "청주페이 결제 가능",
     "opinet_product_code": "B027",
     "fuel_type": "휘발유",
@@ -1457,18 +1457,18 @@
         "price_text": "1895원/L",
         "price_num": 1895,
         "trade_dt": "20261215",
-        "trade_tm": "173259",
-        "updated_at_fmt": "26.12.15 17:32",
-        "_updated_at_dt": "2026-12-15T17:32:59"
+        "trade_tm": "204202",
+        "updated_at_fmt": "26.12.15 20:42",
+        "_updated_at_dt": "2026-12-15T20:42:02"
       },
       "경유": {
         "product_code": "D047",
         "price_text": "1885원/L",
         "price_num": 1885,
-        "trade_dt": "20261215",
-        "trade_tm": "172457",
-        "updated_at_fmt": "26.12.15 17:24",
-        "_updated_at_dt": "2026-12-15T17:24:57"
+        "trade_dt": "20261216",
+        "trade_tm": "074316",
+        "updated_at_fmt": "26.12.16 07:43",
+        "_updated_at_dt": "2026-12-16T07:43:16"
       }
     },
     "primary_price_today": "1895원/L"
@@ -1484,15 +1484,15 @@
     "longitude": 127.509963,
     "source_url": "https://search.konacard.co.kr/payable-merchants/cheongju",
     "opinet_uni_id": "A0017317",
-    "trade_dt": "20261215",
-    "trade_tm": "175307",
+    "trade_dt": "20261216",
+    "trade_tm": "074859",
     "gasoline_price_today": "1837원/L",
     "match_source": "Opinet API",
     "opinet_os_nm": "골든벨주유소",
     "opinet_new_adr": "충북 청주시 상당구 용담동 산성로183",
     "price_num": 1837,
-    "updated_at_fmt": "26.12.15 17:53",
-    "_updated_at_dt": "2026-12-15T17:53:07",
+    "updated_at_fmt": "26.12.16 07:48",
+    "_updated_at_dt": "2026-12-16T07:48:59",
     "payment_status": "청주페이 결제 가능",
     "opinet_product_code": "B027",
     "fuel_type": "휘발유",
@@ -1501,28 +1501,28 @@
         "product_code": "B034",
         "price_text": "2567원/L",
         "price_num": 2567,
-        "trade_dt": "20261215",
-        "trade_tm": "172851",
-        "updated_at_fmt": "26.12.15 17:28",
-        "_updated_at_dt": "2026-12-15T17:28:51"
+        "trade_dt": "20261216",
+        "trade_tm": "071340",
+        "updated_at_fmt": "26.12.16 07:13",
+        "_updated_at_dt": "2026-12-16T07:13:40"
       },
       "휘발유": {
         "product_code": "B027",
         "price_text": "1837원/L",
         "price_num": 1837,
-        "trade_dt": "20261215",
-        "trade_tm": "175307",
-        "updated_at_fmt": "26.12.15 17:53",
-        "_updated_at_dt": "2026-12-15T17:53:07"
+        "trade_dt": "20261216",
+        "trade_tm": "074859",
+        "updated_at_fmt": "26.12.16 07:48",
+        "_updated_at_dt": "2026-12-16T07:48:59"
       },
       "경유": {
         "product_code": "D047",
         "price_text": "1857원/L",
         "price_num": 1857,
-        "trade_dt": "20261215",
-        "trade_tm": "173020",
-        "updated_at_fmt": "26.12.15 17:30",
-        "_updated_at_dt": "2026-12-15T17:30:20"
+        "trade_dt": "20261216",
+        "trade_tm": "064628",
+        "updated_at_fmt": "26.12.16 06:46",
+        "_updated_at_dt": "2026-12-16T06:46:28"
       }
     },
     "primary_price_today": "1837원/L"
@@ -1538,15 +1538,15 @@
     "longitude": 127.43962,
     "source_url": "https://search.konacard.co.kr/payable-merchants/cheongju",
     "opinet_uni_id": "A0012194",
-    "trade_dt": "20261215",
-    "trade_tm": "175500",
+    "trade_dt": "20261216",
+    "trade_tm": "074834",
     "gasoline_price_today": "1795원/L",
     "match_source": "Opinet API",
     "opinet_os_nm": "공단주유소",
     "opinet_new_adr": "충북 청주시 흥덕구 가로수로 1315",
     "price_num": 1795,
-    "updated_at_fmt": "26.12.15 17:55",
-    "_updated_at_dt": "2026-12-15T17:55:00",
+    "updated_at_fmt": "26.12.16 07:48",
+    "_updated_at_dt": "2026-12-16T07:48:34",
     "payment_status": "청주페이 결제 가능",
     "opinet_product_code": "B027",
     "fuel_type": "휘발유",
@@ -1555,19 +1555,19 @@
         "product_code": "B027",
         "price_text": "1795원/L",
         "price_num": 1795,
-        "trade_dt": "20261215",
-        "trade_tm": "175500",
-        "updated_at_fmt": "26.12.15 17:55",
-        "_updated_at_dt": "2026-12-15T17:55:00"
+        "trade_dt": "20261216",
+        "trade_tm": "074834",
+        "updated_at_fmt": "26.12.16 07:48",
+        "_updated_at_dt": "2026-12-16T07:48:34"
       },
       "경유": {
         "product_code": "D047",
         "price_text": "1785원/L",
         "price_num": 1785,
-        "trade_dt": "20261215",
-        "trade_tm": "175901",
-        "updated_at_fmt": "26.12.15 17:59",
-        "_updated_at_dt": "2026-12-15T17:59:01"
+        "trade_dt": "20261216",
+        "trade_tm": "073955",
+        "updated_at_fmt": "26.12.16 07:39",
+        "_updated_at_dt": "2026-12-16T07:39:55"
       }
     },
     "primary_price_today": "1795원/L"
@@ -1583,15 +1583,15 @@
     "longitude": 127.536311,
     "source_url": "https://search.konacard.co.kr/payable-merchants/cheongju",
     "opinet_uni_id": "A0011962",
-    "trade_dt": "20261215",
-    "trade_tm": "173939",
+    "trade_dt": "20261216",
+    "trade_tm": "070945",
     "gasoline_price_today": "1785원/L",
     "match_source": "Opinet API",
     "opinet_os_nm": "기령주유소",
     "opinet_new_adr": "충북 청주시 상당구 남일면 단재로 1009",
     "price_num": 1785,
-    "updated_at_fmt": "26.12.15 17:39",
-    "_updated_at_dt": "2026-12-15T17:39:39",
+    "updated_at_fmt": "26.12.16 07:09",
+    "_updated_at_dt": "2026-12-16T07:09:45",
     "payment_status": "청주페이 결제 가능",
     "opinet_product_code": "B027",
     "fuel_type": "휘발유",
@@ -1600,19 +1600,19 @@
         "product_code": "B027",
         "price_text": "1785원/L",
         "price_num": 1785,
-        "trade_dt": "20261215",
-        "trade_tm": "173939",
-        "updated_at_fmt": "26.12.15 17:39",
-        "_updated_at_dt": "2026-12-15T17:39:39"
+        "trade_dt": "20261216",
+        "trade_tm": "070945",
+        "updated_at_fmt": "26.12.16 07:09",
+        "_updated_at_dt": "2026-12-16T07:09:45"
       },
       "경유": {
         "product_code": "D047",
         "price_text": "1789원/L",
         "price_num": 1789,
         "trade_dt": "20261215",
-        "trade_tm": "175908",
-        "updated_at_fmt": "26.12.15 17:59",
-        "_updated_at_dt": "2026-12-15T17:59:08"
+        "trade_tm": "193016",
+        "updated_at_fmt": "26.12.15 19:30",
+        "_updated_at_dt": "2026-12-15T19:30:16"
       }
     },
     "primary_price_today": "1785원/L"
@@ -1628,15 +1628,15 @@
     "longitude": 127.517674,
     "source_url": "https://search.konacard.co.kr/payable-merchants/cheongju",
     "opinet_uni_id": "A0012084",
-    "trade_dt": "20261215",
-    "trade_tm": "162654",
+    "trade_dt": "20261216",
+    "trade_tm": "075758",
     "gasoline_price_today": "1839원/L",
     "match_source": "Opinet API",
     "opinet_os_nm": "남일주유소",
     "opinet_new_adr": "충북 청주시 상당구 남일면 단재로 828",
     "price_num": 1839,
-    "updated_at_fmt": "26.12.15 16:26",
-    "_updated_at_dt": "2026-12-15T16:26:54",
+    "updated_at_fmt": "26.12.16 07:57",
+    "_updated_at_dt": "2026-12-16T07:57:58",
     "payment_status": "청주페이 결제 가능",
     "opinet_product_code": "B027",
     "fuel_type": "휘발유",
@@ -1645,19 +1645,19 @@
         "product_code": "B027",
         "price_text": "1839원/L",
         "price_num": 1839,
-        "trade_dt": "20261215",
-        "trade_tm": "162654",
-        "updated_at_fmt": "26.12.15 16:26",
-        "_updated_at_dt": "2026-12-15T16:26:54"
+        "trade_dt": "20261216",
+        "trade_tm": "075758",
+        "updated_at_fmt": "26.12.16 07:57",
+        "_updated_at_dt": "2026-12-16T07:57:58"
       },
       "경유": {
         "product_code": "D047",
         "price_text": "1829원/L",
         "price_num": 1829,
-        "trade_dt": "20261215",
-        "trade_tm": "170844",
-        "updated_at_fmt": "26.12.15 17:08",
-        "_updated_at_dt": "2026-12-15T17:08:44"
+        "trade_dt": "20261216",
+        "trade_tm": "061241",
+        "updated_at_fmt": "26.12.16 06:12",
+        "_updated_at_dt": "2026-12-16T06:12:41"
       }
     },
     "primary_price_today": "1839원/L"
@@ -1673,15 +1673,15 @@
     "longitude": 127.430421,
     "source_url": "https://search.konacard.co.kr/payable-merchants/cheongju",
     "opinet_uni_id": "A0016634",
-    "trade_dt": "20261215",
-    "trade_tm": "174140",
+    "trade_dt": "20261216",
+    "trade_tm": "072619",
     "gasoline_price_today": "1805원/L",
     "match_source": "Opinet API",
     "opinet_os_nm": "남청주동자주유소",
     "opinet_new_adr": "충북 청주시 서원구 남이면 청남로 1040",
     "price_num": 1805,
-    "updated_at_fmt": "26.12.15 17:41",
-    "_updated_at_dt": "2026-12-15T17:41:40",
+    "updated_at_fmt": "26.12.16 07:26",
+    "_updated_at_dt": "2026-12-16T07:26:19",
     "payment_status": "청주페이 결제 가능",
     "opinet_product_code": "B027",
     "fuel_type": "휘발유",
@@ -1690,19 +1690,19 @@
         "product_code": "B027",
         "price_text": "1805원/L",
         "price_num": 1805,
-        "trade_dt": "20261215",
-        "trade_tm": "174140",
-        "updated_at_fmt": "26.12.15 17:41",
-        "_updated_at_dt": "2026-12-15T17:41:40"
+        "trade_dt": "20261216",
+        "trade_tm": "072619",
+        "updated_at_fmt": "26.12.16 07:26",
+        "_updated_at_dt": "2026-12-16T07:26:19"
       },
       "경유": {
         "product_code": "D047",
         "price_text": "1795원/L",
         "price_num": 1795,
-        "trade_dt": "20261215",
-        "trade_tm": "170722",
-        "updated_at_fmt": "26.12.15 17:07",
-        "_updated_at_dt": "2026-12-15T17:07:22"
+        "trade_dt": "20261216",
+        "trade_tm": "074423",
+        "updated_at_fmt": "26.12.16 07:44",
+        "_updated_at_dt": "2026-12-16T07:44:23"
       }
     },
     "primary_price_today": "1805원/L"
@@ -1719,14 +1719,14 @@
     "source_url": "https://search.konacard.co.kr/payable-merchants/cheongju",
     "opinet_uni_id": "A0012064",
     "trade_dt": "20261215",
-    "trade_tm": "174616",
+    "trade_tm": "181235",
     "gasoline_price_today": "1789원/L",
     "match_source": "Opinet API",
     "opinet_os_nm": "다복주유소",
     "opinet_new_adr": "충북 청주시 서원구 현도면 시목부강로 199",
     "price_num": 1789,
-    "updated_at_fmt": "26.12.15 17:46",
-    "_updated_at_dt": "2026-12-15T17:46:16",
+    "updated_at_fmt": "26.12.15 18:12",
+    "_updated_at_dt": "2026-12-15T18:12:35",
     "payment_status": "청주페이 결제 가능",
     "opinet_product_code": "B027",
     "fuel_type": "휘발유",
@@ -1735,19 +1735,19 @@
         "product_code": "D047",
         "price_text": "1779원/L",
         "price_num": 1779,
-        "trade_dt": "20261215",
-        "trade_tm": "172451",
-        "updated_at_fmt": "26.12.15 17:24",
-        "_updated_at_dt": "2026-12-15T17:24:51"
+        "trade_dt": "20261216",
+        "trade_tm": "075025",
+        "updated_at_fmt": "26.12.16 07:50",
+        "_updated_at_dt": "2026-12-16T07:50:25"
       },
       "휘발유": {
         "product_code": "B027",
         "price_text": "1789원/L",
         "price_num": 1789,
         "trade_dt": "20261215",
-        "trade_tm": "174616",
-        "updated_at_fmt": "26.12.15 17:46",
-        "_updated_at_dt": "2026-12-15T17:46:16"
+        "trade_tm": "181235",
+        "updated_at_fmt": "26.12.15 18:12",
+        "_updated_at_dt": "2026-12-15T18:12:35"
       }
     },
     "primary_price_today": "1789원/L"
@@ -1786,15 +1786,15 @@
     "longitude": 127.467805,
     "source_url": "https://search.konacard.co.kr/payable-merchants/cheongju",
     "opinet_uni_id": "A0012026",
-    "trade_dt": "20261215",
-    "trade_tm": "171026",
+    "trade_dt": "20261216",
+    "trade_tm": "072738",
     "gasoline_price_today": "1799원/L",
     "match_source": "Opinet API",
     "opinet_os_nm": "대명주유소",
     "opinet_new_adr": "충북 청주시 흥덕구 직지대로 674",
     "price_num": 1799,
-    "updated_at_fmt": "26.12.15 17:10",
-    "_updated_at_dt": "2026-12-15T17:10:26",
+    "updated_at_fmt": "26.12.16 07:27",
+    "_updated_at_dt": "2026-12-16T07:27:38",
     "payment_status": "청주페이 결제 가능",
     "opinet_product_code": "B027",
     "fuel_type": "휘발유",
@@ -1803,10 +1803,10 @@
         "product_code": "B027",
         "price_text": "1799원/L",
         "price_num": 1799,
-        "trade_dt": "20261215",
-        "trade_tm": "171026",
-        "updated_at_fmt": "26.12.15 17:10",
-        "_updated_at_dt": "2026-12-15T17:10:26"
+        "trade_dt": "20261216",
+        "trade_tm": "072738",
+        "updated_at_fmt": "26.12.16 07:27",
+        "_updated_at_dt": "2026-12-16T07:27:38"
       },
       "경유": {
         "product_code": "D047",
